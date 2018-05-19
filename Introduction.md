@@ -351,9 +351,9 @@ they behave much like Arrays and Tuples. However, one cannot put non integer val
  (table 1 2 3 4))
 
 (def my-buffer @"thisismutable")
-(def my-buffer2 @\====\
+(def my-buffer2 @```
  This is also mutable ":)"
- \====\)
+ ```)
 ```
 
 To read the values in a data structure, use the get function. The first parameter is the data structure
