@@ -190,7 +190,6 @@ failure to return or error.
 | `jmp`       | `(jmp label)`               | pc = label, pc += offset          |
 | `jmpif`     | `(jmpif cond label)`        | if $cond pc = label else pc++     |
 | `jmpno`     | `(jmpno cond label)`        | if $cond pc++ else pc = label     |
-| `len`       | `(len dest ds)`             | $dest = length(ds)                |
 | `ldc`       | `(ldc dest index)`          | $dest = constants[index]          |
 | `ldf`       | `(ldf dest)`                | $dest = false                     |
 | `ldi`       | `(ldi dest integer)`        | $dest = integer                   |
@@ -198,6 +197,7 @@ failure to return or error.
 | `lds`       | `(lds dest)`                | $dest = current closure (self)    |
 | `ldt`       | `(ldt dest)`                | $dest = true                      |
 | `ldu`       | `(ldu dest env index)`      | $dest = envs[env][index]          |
+| `len`       | `(len dest ds)`             | $dest = length(ds)                |
 | `lt`        | `(lt dest lhs rhs)`         | $dest = $lhs < $rhs               |
 | `lti`       | `(lti dest lhs rhs)`        | $dest = $lhs \<i $rhs             |
 | `ltim`      | `(ltim dest lhs im)`        | $dest = $lhs \<i im               |
