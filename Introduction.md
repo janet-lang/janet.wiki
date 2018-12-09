@@ -372,7 +372,7 @@ itself, and the second parameter is the key.
 (get @{:a 1} :a) # -> 1
 (get {:a 1} :a) # -> 1
 (get @[:a :b :c] 2) # -> :c
-(get (tuple "a" "b" "c") 1) # -> "a"
+(get (tuple "a" "b" "c") 1) # -> "b"
 (get @"hello, world" 1) # -> 101
 (get "hello, world" 0) # -> 104
 ```
