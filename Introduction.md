@@ -558,13 +558,13 @@ fiber is in to differentiate errors from return values from user defined signals
 
 To create a fiber, user the `fiber/new` function. The fiber constructor take one or two arguments.
 the first, necessary argument is the function that the fiber will execute. This function must accept
-an arity of one. The next optional argument is a collection of flags checking what kinds of
+an arity of zero. The next optional argument is a collection of flags checking what kinds of
 signals to trap and return via `resume`. This is useful so
 the programmer does not need to handle all different kinds of signals from a fiber. Any untrapped signals
 are simply propagated to the next fiber. 
 
 ```lisp
-(def f (fiber/new (fn @[]
+(def f (fiber/new (fn []
                    (yield 1)
                    (yield 2)
                    (yield 3)
@@ -595,7 +595,7 @@ Besides being used as coroutines, fibers can be used to implement error handling
  (print "never gets here"))
 
 # Use the :e flag to only trap errors.
-(def f (fiber.new my-function-that-errors :e))
+(def f (fiber/new my-function-that-errors :e))
 (def result (resume f))
 (if (= (fiber/status f) :error)
  (print "result contains the error")
